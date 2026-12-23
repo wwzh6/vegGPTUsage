@@ -1,1 +1,1 @@
-{"version":1,"publishedAtMs":1798062607688,"state":{"data":null,"lastAttemptAtMs":1798062607133,"lastCompletedAtMs":1798062607687,"nextAllowedAtMs":1798062622133,"nextRefreshAtMs":1798063207687,"autoPaused":false,"error":"unbound"}}
+{"version":1,"publishedAtMs":1798062607688,"state":{"data":null,"lastAttemptAtMs":1798062607133,"lastCompletedAtMs":1798062607687,"nextAllowedAtMs":1798062622133,"nextRefreshAtMs":1798063207687,"autoPaused":false,"error":"unbound"},"publisherLease":{"owner":"cf8bcbdf-8da2-4c45-972a-44be9bbc836e","expiresAtMs":1798063324494}}
